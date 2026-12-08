@@ -1,0 +1,16 @@
+CASE 001 - CORRELATION ANALYSIS
+
+Account: employee01
+Previous failed attempts: 3
+Success time: 2026-12-01 09:20:00
+Success source IP: 192.0.2.25
+IP comparison: Matching source IP observed
+Assessment: Requires further investigation
+----------------------------------------
+Account: employee02
+Previous failed attempts: 1
+Success time: 2026-12-01 11:05:00
+Success source IP: 192.0.2.15
+IP comparison: Different source IP observed
+Assessment: Requires further investigation
+----------------------------------------

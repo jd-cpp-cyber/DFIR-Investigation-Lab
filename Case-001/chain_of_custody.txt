@@ -1,0 +1,42 @@
+
+CASE-001 - CHAIN OF CUSTODY
+
+Purpose:
+To document the handling of simulated digital evidence.
+
+Evidence ID: E-001
+File: test_evidence.txt
+Source: Created for simulated training investigation.
+Initial Hash: Recorded in evidence inventory.
+Handling: SHA-256 hash calculated and metadata analyzed.
+
+Evidence ID: E-002
+File: windows_security_events.csv
+Source: Synthetic Windows login event dataset.
+Initial Hash: Recorded in evidence inventory.
+Handling: SHA-256 hash calculated and CSV analysis performed.
+
+Evidence Handling Record:
+
+Activity 1:
+Action: Evidence files created.
+Description: Synthetic evidence prepared for Case-001.
+
+Activity 2:
+Action: Evidence hashing.
+Description: SHA-256 hashes calculated and recorded.
+
+Activity 3:
+Action: Evidence analysis.
+Description: Login events analyzed using Python tools.
+
+Activity 4:
+Action: Report generation.
+Description: Analysis findings combined into a final report.
+
+Environment:
+Kali Linux - Simulated Training Lab
+
+Note:
+This is a training exercise. No real-world evidence collection
+or formal chain-of-custody transfer occurred.

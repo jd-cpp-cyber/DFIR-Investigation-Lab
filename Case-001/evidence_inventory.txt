@@ -1,0 +1,23 @@
+
+CASE-001 - EVIDENCE INVENTORY
+
+Evidence ID: E-001
+File Name: test_evidence.txt
+Evidence Type: Text File
+Location: evidence/test_evidence.txt
+Description: Simulated forensic test evidence.
+SHA-256:
+5662e76505c3ce6f3a22a8fdb98cd681da597e40b6c41c26b834998321eeaa4f
+
+Evidence ID: E-002
+File Name: windows_security_events.csv
+Evidence Type: CSV Dataset
+Location: evidence/windows_security_events.csv
+Description: Synthetic Windows login event dataset.
+SHA-256:
+aee959610e0d9b609f55d8812ffeaf98f278a8c1b6a1a02f1fc2694936cf93fd
+
+Evidence Handling:
+All evidence files are simulated training materials.
+Original evidence should remain unchanged during analysis.
+

@@ -1,0 +1,32 @@
+
+CASE OVERVIEW
+CASE ID: CASE-001
+
+Case Name: Simulated Employee Login Investigation
+
+Investigation Type:
+Digital Forensics and Windows Login Activity Analysis
+
+Environment:
+Simulated Training Environment
+
+Objective:
+To examine simulated Windows login events, identify unusual
+authentication patterns, reconstruct event sequences, and
+document findings.
+
+Scope:
+1. Analyze simulated Windows security event data.
+2. Identify successful and failed login attempts.
+3. Correlate failed attempts with subsequent successful logins.
+4. Generate an investigation report.
+
+Evidence Source:
+Synthetic Windows Security Event CSV dataset.
+
+Limitations:
+This investigation uses simulated data and does not establish
+that an actual security incident or account compromise occurred.
+
+Status:
+Analysis Completed - Documentation In Progress

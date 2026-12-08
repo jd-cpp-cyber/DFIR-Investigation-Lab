@@ -1,0 +1,52 @@
+
+CASE-001 - INVESTIGATION NOTES
+
+Investigation Objective:
+Analyze simulated Windows login activity and identify
+unusual authentication patterns.
+
+Observation 1 - Login Activity:
+A total of 4 successful and 4 failed login events
+were identified in the dataset.
+
+Observation 2 - Employee01:
+Three failed login attempts occurred between
+09:15 and 09:17 on 2026-12-01.
+
+A successful login followed at 09:20 from the
+same source IP address: 192.0.2.25.
+
+Observation 3 - Employee02:
+One failed login attempt occurred at 11:00.
+
+A successful login followed at 11:05 from a
+different source IP address.
+
+Observation 4 - Correlation:
+Both accounts showed failed login attempts
+followed by successful login events within
+the configured 10-minute analysis window.
+
+Tools Used:
+1. SHA-256 Hash Verification
+2. Metadata Analyzer
+3. Timeline Analyzer
+4. Windows Log Analyzer
+5. Incident Reconstruction
+6. Correlation Analyzer
+7. Case Report Generator
+
+Investigation Assessment:
+The observed authentication patterns require
+further investigation.
+
+The simulated dataset alone does not prove
+unauthorized access or account compromise.
+
+Limitations:
+The investigation used synthetic CSV data.
+No raw Windows EVTX files were analyzed.
+No actual employee accounts or systems were involved.
+
+Status:
+Initial analysis completed.

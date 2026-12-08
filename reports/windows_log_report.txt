@@ -1,0 +1,12 @@
+WINDOWS SECURITY LOG ANALYSIS
+
+Successful Logins: 4
+Failed Logins: 4
+
+Failed Attempts by Account:
+employee01: 3
+employee02: 1
+
+Failed Attempts by Source IP:
+192.0.2.25: 3
+192.0.2.30: 1
